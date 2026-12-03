@@ -27,4 +27,4 @@ Escaneie o QR Code com o Expo Go ou pressione `a` (Android) / `i` (iOS).
 - Botão "Novo Jogo" que reinicia tudo com X
 
 ## Estudante
-Nome completo: **SEU NOME COMPLETO AQUI**
+Nome completo: Cauã Andrade do Nascimento - 01821096
